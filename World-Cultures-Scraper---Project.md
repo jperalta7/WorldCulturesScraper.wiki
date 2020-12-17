@@ -25,16 +25,22 @@ Also, we can partner with the Encyclopedia owner to help maintaining the info cu
 * SQLAlchemy for Database development
 
 
-Flask
+## Flask
 Flask is Content Management System framework, which follow the MVC development guidelines. 
 According to Wikipedia is a micro web framework written in Python. It is classified as a microframework because it does not require particular tools or libraries. It has no database abstraction layer, form validation, or any other components where pre-existing third-party libraries provide common functions. 
 
-## MVC Development: is Model View Controllers.
+![Flask](https://upload.wikimedia.org/wikipedia/commons/3/3c/Flask_logo.svg)
+
+## MVC Architecture: is for Model View Controllers.
 Model for Data
 View for pages
 Controllers for configuration.
+![MVC](https://miro.medium.com/proxy/0*Qf1s2lG86MjX-Zcv.jpg)
 
-![Flask](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FFlask_(web_framework)&psig=AOvVaw0OoBp6Plc76LAQJLyeZU_H&ust=1608253596125000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOi2l9Tp0-0CFQAAAAAdAAAAABAI)
+![Python](https://careerkarma.com/blog/wp-content/uploads/2020/01/what-is-python-used-for.jpg)
 
+## Hosted by Heroku:
+Very complete server to host special development technologies like Python.
+![Heroku](https://storage.googleapis.com/hackersandslackers-cdn/2019/02/flask2.jpg)
 
 
