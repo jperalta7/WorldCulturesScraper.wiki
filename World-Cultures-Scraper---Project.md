@@ -1,6 +1,6 @@
-# Welcome to the World Cultures Scraper!
+# The World Cultures Scraper!
 
-Welcome to this Big Data solution to leverage Every Culture Encyclopedia to learn about all cultures existing in the world.
+This is a Big Data solution to leverage Every Culture Encyclopedia to learn about all cultures existing in the world.
 
 https://www.everyculture.com/
 
