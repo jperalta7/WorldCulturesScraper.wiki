@@ -32,9 +32,10 @@ According to Wikipedia is a micro web framework written in Python. It is classif
 ![Flask](https://upload.wikimedia.org/wikipedia/commons/3/3c/Flask_logo.svg)
 
 ## MVC Architecture: is for Model View Controllers.
-Model for Data
-View for pages
-Controllers for configuration.
+* Model for Data
+* View for pages
+* Controllers for configuration.
+
 ![MVC](https://miro.medium.com/proxy/0*Qf1s2lG86MjX-Zcv.jpg)
 
 ![Python](https://careerkarma.com/blog/wp-content/uploads/2020/01/what-is-python-used-for.jpg)
